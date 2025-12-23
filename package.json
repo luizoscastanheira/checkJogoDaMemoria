@@ -1,0 +1,24 @@
+{
+  "name": "check-javascript",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "jogoDaMemoria.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/luizoscastanheira/checkJogoDaMemoria.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/luizoscastanheira/checkJogoDaMemoria/issues"
+  },
+  "homepage": "https://github.com/luizoscastanheira/checkJogoDaMemoria#readme",
+  "dependencies": {
+    "readline-sync": "^1.4.10"
+  }
+}
