@@ -41,6 +41,7 @@ function verificaSeNumero(entrada){
     }
 };
 
+
 // Função de data/hora
 function exibirDataHora(){
     let data = new Date();
