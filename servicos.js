@@ -11,7 +11,15 @@ let tabuleiroNumerado = tabuleiroOriginal.map((array, index) => {
     return index;
 });
 
+// Array que contem o tabuleiro resetado à partirr do tabuleiroNumerado
 let tabuleiroResetado = [...tabuleiroNumerado]
+
+// Função para resetar o tabuleiro numerado
+function resetarTabuleiro(){
+    tabuleiroNumerado =[...tabuleiroResetado]
+    console.clear();
+    console.log(tabuleiroNumerado);
+}
 
 // Função para virar uma carta
 function virarCarta(carta){
@@ -20,13 +28,26 @@ function virarCarta(carta){
     console.log(tabuleiroNumerado);
 }
 
-// Função para resetar o tabuleiro numerado
-//let tabuleiroResetado = tabuleiroOriginal.map((array, index) => {
-//    return index;
-// });
+// Função para verificar se é um numero
+function verificaSeNumero(entrada){
+    if(isNaN(entrada)){
+        return false;
+    }else{
+        if(entrada >= 0 && entrada <= 15){
+            return true;
+        }else{
+            return false;
+        }
+    }
+};
 
+// Função de data/hora
+function exibirDataHora(){
+    let data = new Date();
+    return data;
+}
 
 
 // Exportando as funções
-export { tabuleiroOriginal, tabuleiroNumerado, virarCarta,  tabuleiroResetado }
+export { tabuleiroOriginal, tabuleiroNumerado, virarCarta,  tabuleiroResetado, resetarTabuleiro, verificaSeNumero, exibirDataHora }
 
